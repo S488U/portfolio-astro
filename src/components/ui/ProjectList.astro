@@ -29,7 +29,7 @@ if (featured) {
     filteredProjects.length !== 0 ? (
       <div class="grid w-full place-content-center place-items-center gap-y-4">
         {filteredProjects.map((project) => (
-          <ProjectCard project={project} />
+          <ProjectCard project={project} headingAs={featured ? "h3" : "h2"} />
         ))}
       </div>
     ) : (

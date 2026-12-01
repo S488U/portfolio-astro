@@ -2,9 +2,16 @@
 // export const prerender = false;
 import Header from "./Header.astro";
 import { Icon } from "@dallay/astro-icon/components";
+
+interface Props {
+  headingAs?: "h1" | "h2";
+}
+
+const { headingAs = "h2" } = Astro.props;
 ---
 
 <Header
+  as={headingAs}
   title="Connect Me"
   description="Whether it's a project, opportunity, or tech discussion, my inbox is open."
 />

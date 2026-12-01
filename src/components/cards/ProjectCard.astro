@@ -4,7 +4,7 @@ import Tooltip from "../ui/Tooltip.astro";
 import { slugify } from "../../lib/utils";
 import Pills from "../ui/Pills.astro";
 
-const { project } = Astro.props;
+const { project, headingAs: Heading = "h2" } = Astro.props;
 const { id, data, body } = project;
 const hasBrief = body?.trim().length > 0;
 
@@ -27,9 +27,9 @@ const briefURL = "/project/" + slug;
   id={id}
   class="h-fit w-full scroll-mt-16 rounded border-2 border-border bg-card px-4 py-4 transition-colors hover:bg-card/10 sm:w-3/4 sm:px-7 sm:py-7"
 >
-  <h2 class="text-md sm:text-2xl">
+  <Heading class="text-md sm:text-2xl">
     {title}
-  </h2>
+  </Heading>
   <p class="mt-1 cursor-default text-xs text-muted-foreground sm:text-sm">
     {description}
   </p>
