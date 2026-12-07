@@ -1,6 +1,6 @@
 ---
 title: "DumbCLI"
-description: "DumbCLI is a Node.js CLI tool that saves shell commands you've already verified, so you can rerun them instantly with aliases and `{}` placeholders instead of digging through history."
+description: "DumbCLI is a Node.js CLI tool that saves shell commands you've already verified, so you can rerun them instantly with aliases and {} placeholders instead of digging through history."
 technologies: ["Javascript", "Yargs", "CLI-Table3", "Inquirer", "Prompts", "Chalk"]
 hosted: Github
 tags: []
