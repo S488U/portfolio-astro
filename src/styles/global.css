@@ -179,6 +179,15 @@ input:-webkit-autofill:active {
     @apply leading-normal text-foreground/80;
   }
 
+  :not(pre) > code {
+    @apply rounded-sm border border-border bg-muted/70 px-1.5 py-0.5 font-mono text-[0.875em] font-medium text-foreground;
+
+    &::before,
+    &::after {
+      content: none;
+    }
+  }
+
   hr {
     @apply my-5 border border-border;
   }
