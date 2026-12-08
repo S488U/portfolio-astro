@@ -12,7 +12,7 @@ featureOrder: 5
 ---
 
 
-#### A small journey to my start of DumbCLI
+## A small journey to my start of DumbCLI
 
 Hi Everyone,
 I was disappointed of my windows 10 eating ram like a hungry duck. So I switched to **Vanilla Arch Linux**. When I was starting linux, I had some problems especially the terminal.

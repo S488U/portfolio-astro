@@ -28,13 +28,13 @@ I went to the site, created an account and got the api key.
 
 Then I started working on the website.
 
-#### Step 1: I began creating UI page.
+## Step 1: I began creating UI page.
 For a starter like me, without having any UI ideas. It's a bit hard to start. 
 
 Yeah! I don't have any choice but to start it. I began creating the landing page, then Movie search bar, cards to display and all. Once the landing page was completed. It became much easier to do other pages.
 
 I worked on the individual movie details page
-#### Step 2: Started implementing the functionalities. 
+## Step 2: Started implementing the functionalities. 
 I started to implement JavaScript. At first it was very simple:
 
 ```js
@@ -57,7 +57,7 @@ Began to implement:
 - Credentials Update settings.
 - Add to favourite function.
 
-##### Problems Arose
+### Problems Arose
 I began to get problems on implementing  the Favourites functionalities. 
 
 > What if the user submitted the add to favourite very fast and it duplicates the data in favourite page?
@@ -66,7 +66,7 @@ I thought to filter every movie id on each other. But its not a good DX. And I r
 
 So it saved me. 
 
-#### Conclusions.
+## Conclusions.
 This was one of my best project I worked with external API's. And this project gives me a good Internal mark for my 3rd semester.
 
 *This is what I experienced, This is what I enjoyed!!*

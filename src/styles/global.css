@@ -200,4 +200,16 @@ input:-webkit-autofill:active {
   h6 {
     @apply font-bold;
   }
+
+  h2 {
+    @apply mt-6 mb-2 text-lg;
+  }
+
+  h3 {
+    @apply mt-5 mb-1.5 text-base;
+  }
+
+  h4 {
+    @apply mt-4 mb-1 text-sm;
+  }
 }

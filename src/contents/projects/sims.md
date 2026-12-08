@@ -11,7 +11,7 @@ draft: false
 featureOrder: 1
 ---
 
-#### A Small Blog
+## A Small Blog
 
 Hi Everyone
 
@@ -38,7 +38,7 @@ First of all, Inventory Management System is our Final year project and we named
 
 We planned a lot of functionalities for the project. I'll explain one by one....
 
-##### For Admin
+### For Admin
 
 Admin Manages all the retailers(users), suppliers and staffs and the products.
 
@@ -51,7 +51,7 @@ Functionality proposed for the admin is;
 - view feedback from users.
 - Generate overall data by month or week.
 
-###### For Retailers
+#### For Retailers
 
 - Login window.
 - Able to add products to cart and purchase
@@ -60,7 +60,7 @@ Functionality proposed for the admin is;
 - Export paid invoice.
 - Change customer personal info.
 
-###### For Staffs
+#### For Staffs
 
 - Manage stocks info from their mobile.
 - Adding stocks.
