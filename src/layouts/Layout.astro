@@ -68,10 +68,12 @@ const resolvedOgImage = new URL(
   </head>
   <body>
     <Navbar />
-    <main>
-      <slot />
-    </main>
-    <Footer />
+    <div transition:name="page">
+      <main>
+        <slot />
+      </main>
+      <Footer />
+    </div>
   </body>
 </html>
 
