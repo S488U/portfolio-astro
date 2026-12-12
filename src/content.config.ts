@@ -1,4 +1,4 @@
-import { defineCollection } from "astro:content";
+import { defineCollection, reference } from "astro:content";
 import { glob } from "astro/loaders";
 import { z } from "astro/zod";
 
@@ -19,8 +19,14 @@ const projects = defineCollection({
       live: z.union([z.url(), z.literal("")]).optional(),
       images: z.array(image()).default([]),
       draft: z.boolean().default(false),
-      featureOrder: z.number().optional(),
     }),
 });
 
-export const collections = { projects };
+const featured = defineCollection({
+  loader: glob({ pattern: "featured.json", base: "./src/contents" }),
+  schema: z.object({
+    projects: z.array(reference("projects")).max(5),
+  }),
+});
+
+export const collections = { projects, featured };

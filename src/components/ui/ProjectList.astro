@@ -1,5 +1,10 @@
 ---
-import { getCollection } from "astro:content";
+import {
+  getCollection,
+  getEntries,
+  getEntry,
+  type CollectionEntry,
+} from "astro:content";
 import { twMerge } from "tailwind-merge";
 import ProjectCard from "../cards/ProjectCard.astro";
 
@@ -8,17 +13,21 @@ interface Props {
   errorClass?: string;
 }
 
-const PROJECTS = await getCollection("projects", ({ data }) => !data.draft);
-
 const { featured, errorClass } = Astro.props as Props;
 
-let filteredProjects: typeof PROJECTS = [];
+let filteredProjects: CollectionEntry<"projects">[] = [];
 if (featured) {
-  filteredProjects = PROJECTS.filter((project) => project.data.featureOrder)
-    .sort((a, b) => a.data.featureOrder! - b.data.featureOrder!)
-    .slice(0, 5);
+  const featuredConfig = await getEntry("featured", "featured");
+  if (featuredConfig) {
+    const entries = await getEntries(featuredConfig.data.projects);
+    filteredProjects = entries.filter(
+      (project): project is CollectionEntry<"projects"> =>
+        Boolean(project) && !project.data.draft,
+    );
+  }
 } else {
-  filteredProjects = PROJECTS.sort(
+  const projects = await getCollection("projects", ({ data }) => !data.draft);
+  filteredProjects = projects.toSorted(
     (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
   );
 }
