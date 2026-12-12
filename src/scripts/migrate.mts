@@ -42,7 +42,6 @@ date: ${createdAt}
 github: "${project.url?.github?.link ?? ""}"
 live: "${project.url?.live?.link ?? ""}"
 draft: false
-featureOrder: 0
 ---
 `;
   console.log(`Frontmatter created`);
