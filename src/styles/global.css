@@ -220,4 +220,16 @@ input:-webkit-autofill:active {
   h4 {
     @apply mt-4 mb-1 text-sm;
   }
+
+  img {
+    @apply mx-auto h-auto max-h-[260px] w-auto max-w-full rounded-md border-2 border-border object-contain sm:max-h-[460px];
+  }
+
+  p:has(> img:nth-of-type(2)) {
+    @apply my-6 flex flex-wrap justify-center gap-3 sm:gap-4;
+
+    img {
+      @apply m-0;
+    }
+  }
 }
