@@ -1,6 +1,6 @@
 ---
 title: "Taskt"
-description: "A minimal, offline-first task and habit manager built with Expo and React Native."
+description: "A minimal, offline-first Android task and habit manager built with Expo and React Native."
 technologies: ["Expo", "React Native", "NativeWind", "Drizzle ORM", "TypeScript", "Temporal API"]
 hosted: Android
 tags: ["mobile-app", "android", "offline-first", "college-project"] 
