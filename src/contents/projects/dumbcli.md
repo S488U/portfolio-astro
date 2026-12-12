@@ -8,7 +8,6 @@ date: 2025-01-30
 github: "https://github.com/s488U/dumbcli"
 live: ""
 draft: false
-featureOrder: 5
 ---
 
 

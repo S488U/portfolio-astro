@@ -8,7 +8,6 @@ date: 2023-10-07
 github: "https://github.com/s488u/airforce/"
 live: "https://s488u.github.io/airforce/"
 draft: false
-featureOrder: 0
 ---
 
 

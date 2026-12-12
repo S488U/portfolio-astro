@@ -8,7 +8,6 @@ date: 2026-04-14
 github: "https://github.com/S488U/Taskt"
 live: ""
 draft: false
-featureOrder: 3
 ---
 
 ## How Taskt evolved

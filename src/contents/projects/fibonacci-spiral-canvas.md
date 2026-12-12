@@ -8,7 +8,6 @@ date: 2026-02-10
 github: "https://github.com/S488U/fibonacci-spiral-canvas"
 live: "https://s488u.github.io/fibonacci-spiral-canvas/"
 draft: false
-featureOrder: 2
 ---
 
 

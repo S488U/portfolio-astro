@@ -8,7 +8,6 @@ date: 2023-09-07
 github: "https://github.com/s488u/college"
 live: "https://plexaur.com"
 draft: false
-featureOrder: 3
 ---
 
 ## A small blog

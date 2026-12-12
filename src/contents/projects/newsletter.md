@@ -8,5 +8,4 @@ date: 2024-07-11
 github: "https://github.com/S488U/newsletter"
 live: ""
 draft: false
-featureOrder: 0
 ---

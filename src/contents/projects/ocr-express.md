@@ -8,7 +8,6 @@ date: 2025-06-20
 github: "https://github.com/s488u/ocr-express/"
 live: "https://ocr-express.vercel.app/"
 draft: false
-featureOrder: 4
 ---
 
 

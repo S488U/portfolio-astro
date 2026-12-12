@@ -8,7 +8,6 @@ date: 2025-04-04
 github: "https://github.com/S488U/sims-backend"
 live: "https://suims.vercel.app/"
 draft: false
-featureOrder: 1
 ---
 
 ## A Small Blog
