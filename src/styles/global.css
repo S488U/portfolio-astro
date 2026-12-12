@@ -225,10 +225,24 @@ input:-webkit-autofill:active {
     @apply mx-auto h-auto max-h-[260px] w-auto max-w-full rounded-md border-2 border-border object-contain sm:max-h-[460px];
   }
 
-  p:has(> img:nth-of-type(2)) {
-    @apply my-6 flex flex-wrap justify-center gap-3 sm:gap-4;
+  figure {
+    @apply mx-auto my-6 table max-w-full;
 
     img {
+      @apply m-0;
+    }
+  }
+
+  figcaption {
+    display: table-caption;
+    caption-side: bottom;
+    @apply mt-1.5 text-center text-xs text-muted-foreground;
+  }
+
+  .image-group {
+    @apply my-6 flex flex-wrap items-start justify-center gap-3 sm:gap-4;
+
+    figure {
       @apply m-0;
     }
   }

@@ -3,6 +3,7 @@ import { defineConfig, fontProviders, envField } from "astro/config";
 import tailwindcss from "@tailwindcss/vite";
 import { unified } from "@astrojs/markdown-remark";
 import rehypeExternalLinks from "rehype-external-links";
+import { rehypeImageCaptions } from "./src/lib/rehypeImageCaptions";
 import icon from "@dallay/astro-icon";
 
 import vercel from "@astrojs/vercel";
@@ -46,6 +47,7 @@ export default defineConfig({
     },
     processor: unified({
       rehypePlugins: [
+        rehypeImageCaptions,
         [
           rehypeExternalLinks,
           { target: "_blank", rel: ["nofollow", "noopener", "noreferrer"] },
